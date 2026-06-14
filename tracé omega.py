@@ -93,9 +93,9 @@ plt.subplots_adjust(left=0.15, bottom=0.35) #pour éviter la superpositions des 
 
 (line,) = ax.plot(f, comp0, linewidth=2) #on stocke line pour pouvoir ensuite modifier le graphe
 (line_eff,) = ax.plot(f, comp0_eff, linewidth=2)
-vline_f1 = ax.axvline(54, linestyle='--', color='navy',linewidth=1)
-vline_f2 = ax.axvline(106, linestyle='--', color='navy',linewidth=1)
-vline_f3 = ax.axvline(127, linestyle='--', color='navy',linewidth=1)
+#vline_f1 = ax.axvline(54, linestyle='--', color='navy',linewidth=1)
+#vline_f2 = ax.axvline(106, linestyle='--', color='navy',linewidth=1)
+#vline_f3 = ax.axvline(127, linestyle='--', color='navy',linewidth=1)
 
 ax_n = plt.axes([0.2, 0.25, 0.65, 0.03])     #positionne les sliders 
 ax_l = plt.axes([0.2, 0.20, 0.65, 0.03])
